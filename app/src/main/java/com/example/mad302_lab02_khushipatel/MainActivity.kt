@@ -15,7 +15,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
+        // This RecyclerView displays the list of products
         val recyclerView = findViewById<RecyclerView>(R.id.recyclerView)
 
         val products = listOf(
